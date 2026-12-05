@@ -2,3 +2,4 @@ Student Registration
 Name : Shaurya
 USN : 1DS25CS243
 Eligibility : Pending
+Profile fields: name,email,department
