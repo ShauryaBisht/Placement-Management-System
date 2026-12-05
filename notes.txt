@@ -1,2 +1,3 @@
 Project development notes
 Main branch maintainence note
+Notifications enabled for application status changes
