@@ -1,3 +1,6 @@
 Placement Application
 Status : Applied
 EOFF
+Eligibility check : CGPA must meet job requirement
+Application status: Submitted
+
