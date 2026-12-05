@@ -1,2 +1,3 @@
 Company Management
 Company : ABC Technologies
+Job posting : title,location,deadline
